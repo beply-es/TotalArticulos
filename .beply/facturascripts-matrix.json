@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "verifiedAt": "2026-12-02",
+  "source": "https://github.com/NeoRazorX/facturascripts/tree/v2025.71",
+  "defaultRef": "v2025.71",
+  "phpVersions": ["8.4"],
+  "supported": [
+    {
+      "ref": "v2025.71",
+      "role": "production",
+      "php": "8.4",
+      "required": true
+    },
+    {
+      "ref": "v2026.72",
+      "role": "latest-stable",
+      "php": "8.4",
+      "required": true
+    }
+  ],
+  "canary": []
+}
